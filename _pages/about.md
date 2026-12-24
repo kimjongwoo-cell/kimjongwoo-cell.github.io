@@ -55,6 +55,7 @@ I’m always looking for practical challenges, regardless of domain.
 ## News
 
 <ul class="news-list">
+  <li><span class="news-date">Dec 2026</span><span>Looped Prior-Fitted Networks and LPLP are accepted to <b>ICLR 2027</b>.</span></li>
   <li><span class="news-date">Nov 2026</span><span>GraPE is accepted to <b>KDD 2027</b>.</span></li>
   <li><span class="news-date">Aug 2026</span><span>Knowledge World Model for learning path recommendation is accepted to <b>CIKM 2026</b>.</span></li>
   <li><span class="news-date">Apr 2026</span><span>FeedEval is accepted to <b>ACL 2026 Findings</b>.</span></li>
